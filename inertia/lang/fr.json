@@ -1,0 +1,522 @@
+{
+    "title": "Prêts Moorhart",
+    "home": {
+        "title": "Prêts Moorhart"
+    },
+    "organization": {
+        "title": "Mon organisation",
+        "navLink": "Mon organisation",
+        "roles": {
+            "owner": "Propriétaire",
+            "admin": "Administrateur",
+            "staff": "Staff"
+        },
+        "members": {
+            "count": "membre | membre | membres",
+            "add": "Ajouter un membre",
+            "submit": "Créer",
+            "promote": "Promouvoir",
+            "demote": "Rétrograder",
+            "remove": "Retirer",
+            "empty": "Aucun membre dans l'organisation",
+            "mode": "Type de membre",
+            "modeNew": "Créer un nouveau compte",
+            "modeExisting": "Rattacher un client existant",
+            "existingUser": "Client",
+            "existingUserPlaceholder": "Sélectionner un client indépendant",
+            "table": {
+                "username": "Nom d'utilisateur",
+                "role": "Rôle",
+                "actions": "Actions"
+            },
+            "removeConfirm": {
+                "title": "Retirer ce membre ?",
+                "description": "{username} sera retiré de l'organisation et deviendra un client indépendant. Son compte ne sera pas supprimé.",
+                "cancel": "Annuler",
+                "confirm": "Retirer"
+            }
+        }
+    },
+    "layout": {
+        "nav": {
+            "label": "Navigation principale",
+            "home": "Accueil – Prêts Moorhart",
+            "menu": "Menu de navigation",
+            "account": "Mon compte"
+        },
+        "theme": {
+            "enableDark": "Activer le mode sombre",
+            "enableLight": "Activer le mode clair"
+        }
+    },
+    "auth": {
+        "login": {
+            "title": "Connexion",
+            "discord": "Se connecter avec Discord"
+        }
+    },
+    "errors": {
+        "notFound": {
+            "title": "Page introuvable",
+            "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
+            "back": "Retour à l'accueil"
+        }
+    },
+    "admin": {
+        "title": "Admin",
+        "common": {
+            "resetFilters": "Réinitialiser les filtres",
+            "weekly": {
+                "current": "Actuelle",
+                "next": "Prochaine"
+            },
+            "expand": "Afficher",
+            "collapse": "Réduire"
+        },
+        "layout": {
+            "logout": "Se déconnecter",
+            "menu": {
+                "home": "Page d'accueil",
+                "dashboard": "Tableau de bord",
+                "loans": "Prêts",
+                "capital": "Capital",
+                "siteSettings": "Paramètres",
+                "users": "Utilisateurs",
+                "organizations": "Organisations",
+                "expenses": "Dépenses"
+            }
+        },
+        "siteSettings": {
+            "title": "Paramètres",
+            "description": "Paramètres globaux de l'application : logo, système fiscal et date de début de la semaine 1.",
+            "logo": {
+                "title": "Logo",
+                "upload": "Changer le logo",
+                "reset": "Réinitialiser",
+                "hint": "JPG, PNG ou WEBP, 5 Mo max."
+            },
+            "weekOneStart": {
+                "title": "Semaine 1",
+                "hint": "Date de début de la semaine 1, utilisée pour tous les calculs de semaine de jeu (du lundi au dimanche inclus). Doit être un lundi, et ne peut être repoussée que vers une date ultérieure à la date par défaut ({date}), jamais antérieure.",
+                "field": "Date de début de la semaine 1",
+                "save": "Enregistrer",
+                "reset": "Réinitialiser (défaut)"
+            },
+            "taxSystem": {
+                "title": "Système fiscal",
+                "hint": "Le taux fixe s'applique uniformément sur tout le bénéfice. Avec les tranches progressives, chaque tranche de bénéfice est taxée à son propre taux (comme l'impôt sur le revenu). Avec la taxation progressive intégrale, c'est tout le bénéfice qui est taxé au taux du palier atteint. Le taux, les tranches et les paliers se paramètrent depuis le tableau de bord.",
+                "flat": "Pourcentage fixe",
+                "progressive": "Tranches progressives",
+                "progressiveFull": "Taxation progressive intégrale"
+            },
+            "isTaxed": {
+                "field": "La compagnie est imposée",
+                "hint": "Si la compagnie est imposée, elle paie chaque semaine une taxe sur ses bénéfices, calculée selon le système fiscal choisi ci-dessous. Sinon, aucune taxe n'est calculée."
+            }
+        },
+        "users": {
+            "title": "Utilisateurs",
+            "new": "Créer un utilisateur",
+            "table": {
+                "username": "Nom d'utilisateur",
+                "role": "Rôle",
+                "createdAt": "Inscrit le",
+                "lastActivity": "Dernière activité",
+                "never": "Jamais",
+                "actions": "Actions",
+                "view": "Voir",
+                "userCount": "utilisateur | utilisateur | utilisateurs",
+                "empty": "Aucun utilisateur trouvé",
+                "allRoles": "Tous les rôles",
+                "allStatuses": "Tous les statuts",
+                "active": "Actif",
+                "inactive": "Inactif"
+            },
+            "show": {
+                "title": "Utilisateur",
+                "back": "Retour à la liste",
+                "save": "Enregistrer les modifications",
+                "delete": "Supprimer l'utilisateur",
+                "deleteConfirm": {
+                    "title": "Supprimer cet utilisateur ?",
+                    "description": "{username} sera supprimé définitivement.",
+                    "cancel": "Annuler",
+                    "confirm": "Supprimer"
+                },
+                "fields": {
+                    "username": "Nom d'utilisateur",
+                    "role": "Rôle",
+                    "enabled": "Compte actif",
+                    "id": "Identifiant",
+                    "createdAt": "Inscrit le",
+                    "updatedAt": "Modifié le",
+                    "lastActivity": "Dernière activité",
+                    "roles": {
+                        "admin": "Propriétaire",
+                        "auditor": "Auditeur",
+                        "client": "Client"
+                    }
+                }
+            },
+            "create": {
+                "title": "Créer un utilisateur",
+                "back": "Retour à la liste",
+                "submit": "Créer",
+                "fields": {
+                    "discordId": "Identifiant Discord",
+                    "username": "Nom d'utilisateur",
+                    "role": "Rôle",
+                    "rolePlaceholder": "Sélectionner un rôle",
+                    "organizationMode": "Organisation",
+                    "organizationModeNone": "Aucune organisation (client indépendant)",
+                    "organizationModeExisting": "Rattacher à une organisation existante",
+                    "organizationModeNew": "Créer une nouvelle organisation",
+                    "organization": "Organisation",
+                    "organizationPlaceholder": "Sélectionner une organisation",
+                    "organizationName": "Nom de la nouvelle organisation",
+                    "organizationRole": "Rôle dans l'organisation",
+                    "organizationRolePlaceholder": "Sélectionner un rôle"
+                }
+            }
+        },
+        "organizations": {
+            "title": "Organisations",
+            "new": "Créer une organisation",
+            "table": {
+                "count": "organisation | organisation | organisations",
+                "search": "Rechercher une organisation…",
+                "name": "Nom",
+                "members": "Membres",
+                "owner": "Propriétaire",
+                "noOwner": "Aucun",
+                "actions": "Actions",
+                "view": "Voir",
+                "empty": "Aucune organisation trouvée",
+                "disabled": "Désactivée"
+            },
+            "create": {
+                "title": "Créer une organisation",
+                "back": "Retour à la liste",
+                "submit": "Créer",
+                "fields": {
+                    "name": "Nom de l'organisation"
+                }
+            },
+            "show": {
+                "title": "Organisation",
+                "back": "Retour à la liste",
+                "save": "Enregistrer les modifications",
+                "delete": "Supprimer l'organisation",
+                "deleteConfirm": {
+                    "title": "Supprimer cette organisation ?",
+                    "description": "{name} sera supprimée définitivement. Ses membres deviendront des clients indépendants, leurs comptes ne seront pas supprimés.",
+                    "cancel": "Annuler",
+                    "confirm": "Supprimer"
+                },
+                "enabled": "Organisation active",
+                "enabledHint": "Désactivée, elle n'apparaît plus nulle part ailleurs que dans ce tableau : elle ne peut plus être choisie pour une commande ou un utilisateur, ses membres perdent l'accès à leur page d'organisation et à leurs prix custom, et leurs commandes passent à leur nom personnel."
+            }
+        },
+        "dashboard": {
+            "title": "Tableau de bord",
+            "tax": {
+                "title": "Fiscalité"
+            },
+            "taxBrackets": {
+                "upperBound": "Jusqu'à (s)",
+                "beyond": "Au-delà",
+                "rate": "Taux (%)",
+                "add": "Ajouter une tranche",
+                "save": "Enregistrer",
+                "summary": "{count} tranche | {count} tranches"
+            },
+            "taxTiers": {
+                "upperBound": "Jusqu'à (s)",
+                "beyond": "Au-delà",
+                "rate": "Taux (%)",
+                "add": "Ajouter un palier",
+                "save": "Enregistrer",
+                "summary": "{count} palier | {count} paliers"
+            },
+            "chart": {
+                "title": "Évolution hebdomadaire"
+            },
+            "weeklyRecap": {
+                "title": "Récap financier hebdomadaire",
+                "week": "Semaine",
+                "revenue": "Chiffre d'affaires",
+                "profit": "Bénéfice",
+                "profitHelp": "Base taxable de la semaine : chiffre d'affaires − dépenses",
+                "weeklyTax": "Taxe hebdo",
+                "taxRate": "Taux appliqué",
+                "topBracket": "Tranche d'imposition la plus haute",
+                "topBracketValue": "Tranche {index} ({rate} %)",
+                "reductions": "Réductions",
+                "reductionsNone": "—",
+                "empty": "Aucune donnée pour le moment",
+                "notAvailable": "—",
+                "capital": "Capital",
+                "outstanding": "Encours prêté",
+                "cash": "Trésorerie",
+                "frozen": "Figé à la clôture",
+                "contributions": "dont apports/retraits : {amount}"
+            },
+            "flatTax": {
+                "title": "Taux fixe",
+                "rate": "Taux (%)",
+                "save": "Mettre à jour"
+            },
+            "weeklyTaxRecord": {
+                "title": "Clôture de la semaine",
+                "recorded": "Semaine enregistrée : taxe et taux figés",
+                "notEntered": "Pas encore clôturée : les chiffres suivent les données actuelles",
+                "save": "Enregistrer la semaine",
+                "saveWeek": "Enregistrer la semaine S{week}",
+                "taxReductions": {
+                    "title": "Réductions fiscales du registre",
+                    "hint": "Ces réductions s'appliquent sur la taxe hebdomadaire calculée, uniquement avec le système fiscal par tranches progressives.",
+                    "donation": {
+                        "label": "Donation de marchandises en quantité (−15 %)",
+                        "description": "Forgerons, alchimistes, taverniers & aubergistes. Fournir un lot de matériel ou de consommable à la Garde Comtale de Bruma, en quantité minimale évaluée par l'Argenterie du Comté."
+                    },
+                    "sponsorship": {
+                        "label": "Sponsoring d'un événement local (−5 %)",
+                        "description": "Tous les commerces et compagnies. Prendre en charge le financement ou la logistique d'un événement qui anime le quartier, la cité ou le Comté."
+                    },
+                    "privilege": {
+                        "label": "Tarif Privilège (−5 %)",
+                        "description": "Forgerons, alchimistes, couturiers, taverniers & aubergistes. Tarif préférentiel d'au moins 10 % pour la Garde du Comté, et remise automatique de 5 % pour tout citoyen enregistré à Bruma."
+                    }
+                },
+                "weekPickerHint": "Choisissez la semaine à enregistrer, ou une semaine déjà enregistrée pour la modifier.",
+                "recordedTag": "enregistrée",
+                "updateWeek": "Modifier l'enregistrement de S{week}",
+                "editHint": "Semaine déjà enregistrée : l'enregistrer à nouveau recalcule sa taxe avec le barème actuel et les réductions cochées.",
+                "tooEarly": "La semaine en cours ne peut être enregistrée qu'à partir du samedi {date}.",
+                "freezes": "Fige l'impôt de la semaine et son capital (capital, encours, trésorerie).",
+                "freezesCapitalOnly": "La compagnie n'est pas imposée : la clôture fige le capital de la semaine (capital, encours, trésorerie)."
+            }
+        },
+        "expenses": {
+            "title": "Dépenses",
+            "add": "Ajouter une dépense",
+            "submit": "Ajouter",
+            "fields": {
+                "week": "Semaine",
+                "title": "Titre",
+                "label": "Libellé",
+                "amount": "Montant"
+            },
+            "weekly": {
+                "title": "Totaux par semaine",
+                "weekBadge": "Semaine {week}"
+            },
+            "table": {
+                "count": "dépense | dépense | dépenses",
+                "search": "Rechercher un titre…",
+                "allWeeks": "Toutes les semaines",
+                "week": "Semaine",
+                "title": "Titre",
+                "label": "Libellé",
+                "amount": "Montant",
+                "actions": "Actions",
+                "empty": "Aucune dépense trouvée"
+            },
+            "delete": {
+                "label": "Supprimer",
+                "title": "Supprimer cette dépense ?",
+                "description": "Cette action est irréversible et supprimera définitivement la dépense « {title} ».",
+                "cancel": "Annuler",
+                "confirm": "Supprimer"
+            }
+        },
+        "loans": {
+            "title": "Prêts",
+            "add": "Nouveau prêt",
+            "statuses": {
+                "upcoming": "À venir",
+                "ongoing": "En cours",
+                "repaid": "Remboursé",
+                "cancelled": "Annulé"
+            },
+            "borrowerTypes": {
+                "organization": "Organisation",
+                "individual": "Particulier"
+            },
+            "fields": {
+                "borrower": "Client",
+                "organizationPlaceholder": "Sélectionner une organisation",
+                "individualPlaceholder": "Sélectionner un particulier",
+                "noOrganization": "Aucune organisation active : créez-en une d'abord.",
+                "noIndividual": "Aucun particulier : créez d'abord un utilisateur avec le rôle Client.",
+                "amount": "Montant prêté (s)",
+                "weeklyRate": "Taux par semaine (%)",
+                "durationWeeks": "Durée (semaines)",
+                "startDate": "Date de début",
+                "datePlaceholder": "Choisir une date",
+                "note": "Note"
+            },
+            "summary": {
+                "installment": "Hebdalité",
+                "totalDue": "Total à rembourser",
+                "totalInterest": "Dont intérêts",
+                "endDate": "Dernière échéance",
+                "paid": "Déjà payé",
+                "remaining": "Reste à payer"
+            },
+            "create": {
+                "title": "Nouveau prêt",
+                "back": "Retour à la liste",
+                "submit": "Créer le prêt",
+                "statusTitle": "Statut à la création",
+                "timing": {
+                    "future": "Le prêt commence le {date} : il sera « à venir » jusque-là, puis passera « en cours ».",
+                    "today": "Le prêt commence aujourd'hui : il est « en cours ».",
+                    "past": "Le prêt a commencé le {date}, dans le passé."
+                },
+                "past": {
+                    "running": {
+                        "title": "Pas encore remboursé",
+                        "hint": "Le prêt est en cours : cochez les hebdalités déjà payées pour connaître le reste dû."
+                    },
+                    "repaid": {
+                        "title": "Déjà remboursé",
+                        "hint": "Archivage : le prêt est enregistré directement comme « remboursé »."
+                    }
+                },
+                "history": {
+                    "title": "Hebdalités passées",
+                    "hint": "Paiements reçus avant la saisie : ils réduisent le reste dû mais ne sont jamais imposés. Laissez le montant vide pour l'hebdalité complète.",
+                    "checkAll": "Tout cocher",
+                    "uncheckAll": "Tout décocher",
+                    "fillTerms": "Renseignez le montant et la durée pour voir les hebdalités.",
+                    "none": "Aucune hebdalité n'est encore échue.",
+                    "tooMuch": "Le total saisi dépasse le montant à rembourser."
+                },
+                "available": "Disponible à prêter actuellement",
+                "overAvailable": "Ce montant dépasse ce qui est disponible : la trésorerie deviendra négative si le prêt est versé (faites un apport avant)."
+            },
+            "schedule": {
+                "title": "Échéancier",
+                "hint": "Un paiement encaissé maintenant compte en semaine {week} : seule sa part d'intérêts entre dans le bénéfice imposable.",
+                "installment": "Hebdalité",
+                "installmentNumber": "Semaine {index}",
+                "dueDate": "Échéance",
+                "paidAmount": "Payé",
+                "state": "État",
+                "collect": "Encaisser",
+                "collectAction": "Encaisser",
+                "historical": "antérieur",
+                "deletePayment": "Supprimer ce paiement",
+                "states": {
+                    "paid": "Payée",
+                    "partial": "Partielle",
+                    "late": "En retard",
+                    "upcoming": "À venir"
+                }
+            },
+            "table": {
+                "count": "prêt | prêt | prêts",
+                "search": "Rechercher un client…",
+                "allStatuses": "Tous les statuts",
+                "borrower": "Client",
+                "amount": "Montant prêté",
+                "weeklyRate": "Taux",
+                "ratePerWeek": "{rate} %/sem.",
+                "installment": "Hebdalités",
+                "remaining": "Reste dû",
+                "startDate": "Début",
+                "status": "Statut",
+                "actions": "Actions",
+                "view": "Voir",
+                "empty": "Aucun prêt trouvé",
+                "guarantee": "Garantie"
+            },
+            "show": {
+                "title": "Prêt",
+                "back": "Retour à la liste",
+                "editTitle": "Conditions du prêt",
+                "save": "Enregistrer les modifications",
+                "delete": "Supprimer",
+                "cancel": "Annuler le prêt",
+                "reopen": "Rétablir le prêt",
+                "archived": "Archive",
+                "deleteConfirm": {
+                    "title": "Supprimer ce prêt ?",
+                    "description": "Le prêt de {amount} accordé à {borrower} et tous ses paiements seront supprimés définitivement. Pour le garder dans l'historique, annulez-le plutôt.",
+                    "cancel": "Annuler",
+                    "confirm": "Supprimer"
+                },
+                "createdBy": "Créé par {username}",
+                "createdAt": "Créé le",
+                "updatedAt": "Modifié le"
+            },
+            "guarantee": {
+                "title": "Garantie",
+                "required": "Obligatoire : au moins un document et/ou des objets en caution d'une valeur au moins égale au total à rembourser.",
+                "documents": "Documents (PDF ou images)",
+                "collateral": "Objets en caution",
+                "addDocuments": "Ajouter des documents",
+                "documentsHint": "PDF, JPG, PNG ou WebP · 10 Mo max par fichier · 10 fichiers max",
+                "removeDocument": "Retirer ce document",
+                "noDocuments": "Aucun document.",
+                "tooLarge": "Trop volumineux (10 Mo max) : {files}",
+                "collateralDescription": "Objets en caution",
+                "collateralPlaceholder": "Ex. : épée longue elfique à garde d'ébène, bague en or sertie d'un rubis…",
+                "collateralHint": "Décrivez le ou les objets déposés en garantie.",
+                "collateralValue": "Valeur estimée des objets (s)",
+                "collateralMinimum": "Doit valoir au moins {amount} (prêt + intérêts).",
+                "collateralValueShort": "Valeur estimée : {amount}",
+                "covers": "couvre le total dû"
+            }
+        },
+        "capital": {
+            "title": "Capital",
+            "types": {
+                "deposit": "Apport",
+                "withdrawal": "Retrait"
+            },
+            "kpis": {
+                "capital": "Capital",
+                "capitalHint": "Trésorerie + encours prêté",
+                "outstanding": "Actuellement prêté",
+                "ongoingLoans": "aucun prêt en cours | {n} prêt en cours | {n} prêts en cours",
+                "available": "Disponible à prêter",
+                "cash": "Trésorerie {amount}",
+                "committed": "{amount} promis aux prêts à venir",
+                "lastWeek": "Semaine {week} vs semaine {previous}",
+                "lastWeekTitle": "Semaine dernière",
+                "performance": "hors apports :",
+                "notEnoughWeeks": "Il faut deux semaines complètes pour comparer."
+            },
+            "form": {
+                "title": "Apport ou retrait",
+                "hint": "Argent mis dans la compagnie ou repris par les propriétaires. Prêts, paiements, dépenses et impôt sont comptés automatiquement.",
+                "amount": "Montant (s)",
+                "label": "Libellé",
+                "labelPlaceholder": "Ex. : apport de la maison Moorhart",
+                "occurredOn": "Date",
+                "withdrawalLimit": "Retrait possible jusqu'à {amount} (trésorerie non promise aux prêts à venir).",
+                "submitDeposit": "Enregistrer l'apport",
+                "submitWithdrawal": "Enregistrer le retrait"
+            },
+            "table": {
+                "title": "Apports et retraits",
+                "hint": "Le reste de l'évolution du capital vient des prêts (intérêts), des dépenses et de l'impôt.",
+                "date": "Date",
+                "type": "Type",
+                "label": "Libellé",
+                "amount": "Montant",
+                "by": "Saisi par",
+                "empty": "Aucun apport ni retrait"
+            },
+            "delete": {
+                "label": "Supprimer",
+                "title": "Supprimer ce mouvement ?",
+                "description": "« {label} » ({amount}) sera supprimé et le capital recalculé. Les semaines déjà clôturées gardent leur capital figé.",
+                "cancel": "Annuler",
+                "confirm": "Supprimer"
+            }
+        }
+    }
+}

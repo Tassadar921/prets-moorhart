@@ -1,0 +1,18 @@
+import vine from '@vinejs/vine';
+import TaxSystemEnum from '#types/enum/tax_system_enum';
+
+export const updateLogoValidator = vine.create({
+    logo: vine.file({ size: '5mb', extnames: ['jpg', 'jpeg', 'png', 'webp'] }),
+});
+
+export const updateIsTaxedValidator = vine.create({
+    isTaxed: vine.boolean(),
+});
+
+export const updateTaxSystemValidator = vine.create({
+    taxSystem: vine.enum(Object.values(TaxSystemEnum)),
+});
+
+export const updateWeekOneStartValidator = vine.create({
+    weekOneStart: vine.string().trim().optional(),
+});

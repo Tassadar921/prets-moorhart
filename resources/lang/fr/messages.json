@@ -1,0 +1,226 @@
+{
+    "title": "Prêts Moorhart",
+    "tooManyRequests": "Trop de tentatives. Veuillez patienter quelques minutes avant de réessayer.",
+    "admin": {
+        "siteSettings": {
+            "logo": {
+                "update": {
+                    "success": "Logo mis à jour avec succès",
+                    "error": "Erreur lors de la mise à jour du logo"
+                },
+                "destroy": {
+                    "success": "Logo réinitialisé avec succès",
+                    "error": "Erreur lors de la réinitialisation du logo"
+                }
+            },
+            "weekOneStart": {
+                "update": {
+                    "success": "Semaine 1 mise à jour avec succès",
+                    "error": "Erreur lors de la mise à jour de la semaine 1",
+                    "invalid": "La date doit être un lundi, postérieur ou égal à la date de la semaine 1 par défaut"
+                }
+            },
+            "taxSystem": {
+                "update": {
+                    "success": "Système fiscal mis à jour avec succès",
+                    "error": "Erreur lors de la mise à jour du système fiscal"
+                }
+            },
+            "isTaxed": {
+                "update": {
+                    "success": "Imposition mise à jour avec succès",
+                    "error": "Erreur lors de la mise à jour de l'imposition"
+                }
+            }
+        },
+        "users": {
+            "update": {
+                "success": "Utilisateur mis à jour avec succès",
+                "error": "Erreur lors de la mise à jour de l'utilisateur"
+            },
+            "create": {
+                "success": "Utilisateur créé avec succès",
+                "error": "Erreur lors de la création de l'utilisateur",
+                "discordIdTaken": "Cet identifiant Discord est déjà utilisé par un autre compte",
+                "missingOrganization": "Veuillez renseigner l'organisation et le rôle du client"
+            },
+            "destroy": {
+                "success": "Utilisateur supprimé avec succès",
+                "error": "Erreur lors de la suppression de l'utilisateur",
+                "self": "Vous ne pouvez pas supprimer votre propre compte",
+                "hasLoans": "Impossible de supprimer cet utilisateur : des prêts lui sont rattachés. Désactivez plutôt son compte."
+            }
+        },
+        "organizations": {
+            "create": {
+                "success": "Organisation créée avec succès",
+                "error": "Erreur lors de la création de l'organisation"
+            },
+            "update": {
+                "success": "Organisation mise à jour avec succès",
+                "error": "Erreur lors de la mise à jour de l'organisation"
+            },
+            "destroy": {
+                "success": "Organisation supprimée avec succès",
+                "error": "Erreur lors de la suppression de l'organisation",
+                "hasLoans": "Impossible de supprimer cette organisation : des prêts lui sont rattachés. Désactivez-la plutôt."
+            },
+            "members": {
+                "create": {
+                    "success": "Membre ajouté avec succès",
+                    "error": "Erreur lors de l'ajout du membre",
+                    "discordIdTaken": "Cet identifiant Discord est déjà utilisé par un autre compte",
+                    "missingUser": "Veuillez sélectionner un client",
+                    "missingFields": "Veuillez renseigner l'identifiant Discord et le nom d'utilisateur",
+                    "userNotEligible": "Ce client n'est plus disponible (déjà rattaché à une organisation, ou compte interne)"
+                },
+                "destroy": {
+                    "success": "Membre retiré de l'organisation",
+                    "error": "Erreur lors du retrait du membre"
+                },
+                "updateRole": {
+                    "success": "Rôle mis à jour avec succès",
+                    "error": "Erreur lors de la mise à jour du rôle"
+                }
+            }
+        },
+        "dashboard": {
+            "taxBrackets": {
+                "update": {
+                    "success": "Tranches fiscales mises à jour avec succès",
+                    "error": "Erreur lors de la mise à jour des tranches fiscales",
+                    "invalid": "Les tranches doivent avoir des seuils croissants, seule la dernière pouvant être illimitée"
+                }
+            },
+            "taxTiers": {
+                "update": {
+                    "success": "Paliers fiscaux mis à jour avec succès",
+                    "error": "Erreur lors de la mise à jour des paliers fiscaux",
+                    "invalid": "Les paliers doivent avoir des seuils croissants, seul le dernier pouvant être illimité"
+                }
+            },
+            "flatTax": {
+                "update": {
+                    "success": "Taux fixe mis à jour avec succès",
+                    "error": "Erreur lors de la mise à jour du taux fixe"
+                }
+            },
+            "weeklyTaxRecord": {
+                "store": {
+                    "success": "Semaine enregistrée avec succès",
+                    "error": "Erreur lors de l'enregistrement de la semaine",
+                    "invalidWeek": "Cette semaine ne peut pas être enregistrée",
+                    "updated": "Enregistrement de la semaine modifié",
+                    "tooEarly": "La semaine en cours ne peut être enregistrée qu'à partir du samedi"
+                }
+            }
+        },
+        "expenses": {
+            "create": {
+                "success": "Dépense ajoutée avec succès",
+                "error": "Erreur lors de l'ajout de la dépense"
+            },
+            "destroy": {
+                "success": "Dépense supprimée avec succès",
+                "error": "Erreur lors de la suppression de la dépense"
+            }
+        },
+        "loans": {
+            "create": {
+                "success": "Prêt créé avec succès",
+                "error": "Erreur lors de la création du prêt"
+            },
+            "update": {
+                "success": "Prêt mis à jour avec succès",
+                "error": "Erreur lors de la mise à jour du prêt"
+            },
+            "destroy": {
+                "success": "Prêt supprimé avec succès",
+                "error": "Erreur lors de la suppression du prêt"
+            },
+            "validation": {
+                "invalidDate": "Date invalide",
+                "invalidBorrower": "Le client doit être une organisation existante ou un utilisateur avec le rôle Client",
+                "invalidHistory": "Hebdalités passées invalides : elles doivent être échues et ne pas dépasser le total à rembourser",
+                "guaranteeRequired": "Un prêt doit avoir une garantie : au moins un document et/ou des objets en caution",
+                "collateralValueRequired": "Indiquez la valeur estimée des objets en caution",
+                "collateralTooLow": "Les objets en caution doivent valoir au moins le total à rembourser (prêt + intérêts)"
+            },
+            "cancel": {
+                "success": "Prêt annulé",
+                "reopened": "Prêt rétabli",
+                "error": "Erreur lors du changement de statut du prêt"
+            },
+            "payments": {
+                "create": {
+                    "success": "Paiement encaissé",
+                    "error": "Erreur lors de l'encaissement"
+                },
+                "destroy": {
+                    "success": "Paiement supprimé",
+                    "error": "Erreur lors de la suppression du paiement"
+                },
+                "notOngoing": "On ne peut encaisser que sur un prêt en cours",
+                "tooMuch": "Ce paiement dépasse ce qui reste à rembourser"
+            },
+            "documents": {
+                "create": {
+                    "success": "Documents ajoutés",
+                    "error": "Erreur lors de l'ajout des documents"
+                },
+                "destroy": {
+                    "success": "Document supprimé",
+                    "error": "Erreur lors de la suppression du document"
+                }
+            }
+        },
+        "capital": {
+            "create": {
+                "success": "Mouvement enregistré",
+                "error": "Erreur lors de l'enregistrement du mouvement"
+            },
+            "destroy": {
+                "success": "Mouvement supprimé",
+                "error": "Erreur lors de la suppression du mouvement"
+            },
+            "validation": {
+                "invalidDate": "Date invalide (pas de date future)",
+                "notEnoughCash": "Retrait impossible : il dépasse la trésorerie disponible (hors argent promis aux prêts à venir)"
+            }
+        }
+    },
+    "organization": {
+        "members": {
+            "create": {
+                "success": "Membre ajouté avec succès",
+                "error": "Erreur lors de l'ajout du membre",
+                "forbiddenRole": "Vous n'êtes pas autorisé à attribuer ce rôle",
+                "discordIdTaken": "Cet identifiant Discord est déjà utilisé par un autre compte",
+                "missingUser": "Veuillez sélectionner un client",
+                "missingFields": "Veuillez renseigner l'identifiant Discord et le nom d'utilisateur",
+                "userNotEligible": "Ce client n'est plus disponible (déjà rattaché à une organisation, ou compte interne)"
+            },
+            "destroy": {
+                "success": "Membre retiré de l'organisation",
+                "error": "Erreur lors du retrait du membre",
+                "forbiddenRole": "Vous n'êtes pas autorisé à retirer ce membre",
+                "cannotTargetSelf": "Vous ne pouvez pas effectuer cette action sur votre propre compte"
+            },
+            "updateRole": {
+                "success": "Rôle mis à jour avec succès",
+                "error": "Erreur lors de la mise à jour du rôle",
+                "cannotTargetSelf": "Vous ne pouvez pas effectuer cette action sur votre propre compte"
+            }
+        }
+    },
+    "auth": {
+        "login": {
+            "error": "Échec de la connexion avec Discord, veuillez réessayer",
+            "notEnabled": "Votre compte a été désactivé.",
+            "unknownAccount": "Aucun compte n'est associé à ce Discord. Contactez un propriétaire."
+        },
+        "logout": {
+            "success": "Vous avez été déconnecté"
+        }
+    }
+}

@@ -1,0 +1,18 @@
+services:
+    app:
+        build:
+            context: .
+            dockerfile: Dockerfile.prod
+        restart: always
+        environment:
+            PORT: 8080
+        volumes:
+            - /etc/dokploy/mounts/cmc-uploads:/app/public/uploads
+            # Private files (loan guarantee documents): never under public/, served by the back office only
+            - /etc/dokploy/mounts/moorhart-storage:/app/storage
+        networks:
+            - dokploy-network
+
+networks:
+    dokploy-network:
+        external: true
